@@ -74,7 +74,8 @@
   /* ---------- Videos: cargar iframe de YouTube al hacer clic ---------- */
   var VIDEO_IDS = {
     '5e6gNLyWJ3U': true,
-    CISINfLvXXE: true
+    CISINfLvXXE: true,
+    TSxTU9JR17w: true
   };
 
   function playVideo(id) {
